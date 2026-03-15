@@ -1,0 +1,29 @@
+.card {
+  padding: 30px;
+  width: 300px;
+  border-radius: 10px;
+  background: white;
+  color: black;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card.dark {
+  background: #1e1e1e;
+  color: white;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  background: #007bff;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
